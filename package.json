@@ -1,0 +1,14 @@
+{
+  "name": "accessible-portfolio-skeleton",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Semantic HTML5 + WCAG-friendly portfolio skeleton",
+  "scripts": {
+    "serve": "http-server -p 8080",
+    "lh": "lighthouse http://localhost:8080 --output html --output-path ./lighthouse-report.html --only-categories=accessibility,seo --chrome-flags=\"--headless\""
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "lighthouse": "^10.0.0"
+  }
+}

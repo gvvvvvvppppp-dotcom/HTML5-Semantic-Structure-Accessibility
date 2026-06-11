@@ -1,0 +1,9 @@
+node_modules/
+/.cache
+.DS_Store
+lighthouse-report.html
+npm-debug.log*
+package-lock.json
+.vscode/
+dist/
+/.env

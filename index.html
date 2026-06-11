@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jane Doe — Web Developer</title>
+  <meta name="description" content="Jane Doe — Frontend developer specializing in accessible, semantic HTML5 and modern web UI.">
+  <link rel="canonical" href="/index.html">
+  <meta name="robots" content="index,follow">
+  <meta property="og:title" content="Jane Doe — Web Developer">
+  <meta property="og:description" content="Accessible portfolio of Jane Doe, frontend developer.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header role="banner" class="site-header">
+    <div class="wrap">
+      <h1 class="site-title"><a href="index.html">Jane Doe</a></h1>
+      <p class="site-tagline">Accessible Frontend Developer</p>
+      <nav role="navigation" aria-label="Primary" class="primary-nav">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="wrap">
+        <h2 id="hero-heading">Hi, I'm Jane — I build accessible interfaces.</h2>
+        <p>Specializing in semantic HTML5, WCAG-compliant interfaces, and performant frontend builds.</p>
+        <p><a class="cta" href="projects.html">View Projects</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-heading" class="featured wrap">
+      <h3 id="featured-heading">Featured Projects</h3>
+      <article aria-labelledby="proj-1" class="project">
+        <h4 id="proj-1">Accessible Blog Template</h4>
+        <p>Semantic HTML5 structure with keyboard-first navigation and robust contrast.</p>
+        <p><a href="projects.html#blog">Learn more</a></p>
+      </article>
+
+      <article aria-labelledby="proj-2" class="project">
+        <h4 id="proj-2">Design System</h4>
+        <p>Component-based, themeable design system with tokens and accessible components.</p>
+        <p><a href="projects.html#design-system">Learn more</a></p>
+      </article>
+    </section>
+
+    <aside class="wrap contact-cta" aria-labelledby="contact-cta-heading">
+      <h3 id="contact-cta-heading">Let's work together</h3>
+      <p>Available for freelance and contract work. <a href="contact.html">Contact me</a>.</p>
+    </aside>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Jane Doe — <a href="#">Privacy</a></p>
+      <nav aria-label="Social links" class="social-nav">
+        <ul>
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — Jane Doe</title>
+  <meta name="description" content="About Jane Doe — web developer focused on accessibility and semantic HTML5.">
+  <link rel="canonical" href="/about.html">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="wrap">
+      <h1 class="site-title"><a href="index.html">Jane Doe</a></h1>
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" role="main">
+    <section aria-labelledby="about-heading">
+      <h1 id="about-heading">About me</h1>
+      <p>I design and build accessible user experiences with semantic HTML5 and progressive enhancement.</p>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <ul>
+        <li>Semantic HTML5</li>
+        <li>WCAG accessibility</li>
+        <li>Responsive CSS</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Jane Doe</p>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
